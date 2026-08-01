@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-handwriting {
+    font-family: 'Caveat', cursive, sans-serif;
+  }
+  .font-dancing {
+    font-family: 'Dancing Script', cursive, sans-serif;
+  }
+  .font-serif-romantic {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+  
+  /* Clean Minimalism Background Dot Grid */
+  .clean-minimalism-bg {
+    background-color: #FDF6F0;
+    background-image: radial-gradient(#F5E8E0 1.5px, transparent 1.5px);
+    background-size: 24px 24px;
+  }
+
+  /* Perangko (Postage Stamp) serrated / scalloped edge pattern */
+  .perangko-border {
+    background-color: #FFF1F1;
+    background-image: 
+      radial-gradient(circle at 0px 0px, transparent 4px, #FFF1F1 5px),
+      radial-gradient(circle at 0px 100%, transparent 4px, #FFF1F1 5px);
+    background-size: 10px 100%;
+    position: relative;
+    box-shadow: 0 4px 12px rgba(82, 61, 53, 0.06);
+  }
+
+  /* Serrated edges using radial mask */
+  .stamp-edge {
+    --r: 6px; /* radius of cutouts */
+    --s: 14px; /* spacing */
+    background: #fffdfa;
+    -webkit-mask: 
+      radial-gradient(var(--r) at var(--r) var(--r), #0000 98%, #000) calc(-1 * var(--r)) calc(-1 * var(--r)) / var(--s) var(--s);
+    mask: 
+      radial-gradient(var(--r) at var(--r) var(--r), #0000 98%, #000) calc(-1 * var(--r)) calc(-1 * var(--r)) / var(--s) var(--s);
+  }
+
+  /* Lined stationery paper */
+  .lined-paper {
+    background-color: #FCFAFA;
+    background-image: linear-gradient(#F5E8E0 1px, transparent 1px);
+    background-size: 100% 2rem;
+  }
+
+  /* Envelope perspective */
+  .perspective-1000 {
+    perspective: 1000px;
+  }
+
+  .preserve-3d {
+    transform-style: preserve-3d;
+  }
+
+  .backface-hidden {
+    backface-visibility: hidden;
+  }
+}
+
+/* Custom scrollbars for paper modal */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4A37366;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4A373aa;
+}
+

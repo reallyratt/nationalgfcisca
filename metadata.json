@@ -1,0 +1,6 @@
+{
+  "name": "Love Letter Envelope",
+  "description": "A cute interactive love letter envelope with perangko postage stamp, opening flap animation, and draggable letter popup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
